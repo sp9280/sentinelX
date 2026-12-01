@@ -2,6 +2,16 @@
 
 All notable changes to **SentinelX** are logged in this file.
 
+## [0.1.3] - 2026-12-01
+### Fixed
+- `backend/app/modules/behavior/service.py`: Added `await self.db.flush()` after creating a new `BehaviorBaseline` so batched events for the same actor do not trigger duplicate insert constraint violations in PostgreSQL.
+- `docker-compose.yml`: Made PostgreSQL host port configurable via `POSTGRES_PORT` (default `5437`) to avoid conflicts with local PostgreSQL on `5432`.
+
+### Verified
+- Live PostgreSQL 16 (`sentinelx-postgres` on `127.0.0.1:5437`) migrated (`alembic upgrade head`) and seeded (`python -m app.seed`).
+- Live FastAPI backend (`http://127.0.0.1:8000/ready`) confirmed `database: ok` and `redis: ok`.
+- Live React + Vite frontend (`http://127.0.0.1:5173/`) confirmed `HTTP 200 OK`.
+
 ## [0.1.2] - 2026-12-01
 ### Added
 - `CHANGELOG.md` to track all project changes.

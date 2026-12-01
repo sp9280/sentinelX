@@ -35,6 +35,7 @@ class BehaviorService:
                     known_values={"ips": [event.source_ip]},
                 )
                 self.db.add(baseline)
+                await self.db.flush()
             else:
                 ips: list[str] = list((baseline.known_values or {}).get("ips", []))
                 baseline.sample_count += 1
