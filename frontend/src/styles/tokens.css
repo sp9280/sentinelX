@@ -1,7 +1,13 @@
 :root {
-  --bg: #f5f7fb;
-  --surface: #ffffff;
-  --surface-secondary: #edf1f7;
+  --bg: #eef2fa;
+  --bg-gradient: radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.14), transparent 38%),
+    radial-gradient(circle at 88% 18%, rgba(14, 165, 233, 0.12), transparent 36%),
+    radial-gradient(circle at 50% 90%, rgba(99, 102, 241, 0.1), transparent 42%);
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-solid: #ffffff;
+  --surface-secondary: rgba(237, 241, 247, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.65);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.8);
   --text-primary: #172033;
   --text-secondary: #64748b;
   --border: #e2e8f0;
@@ -26,9 +32,15 @@
 }
 
 [data-theme="dark"] {
-  --bg: #0b1120;
-  --surface: #111a2d;
-  --surface-secondary: #19243a;
+  --bg: #070d1a;
+  --bg-gradient: radial-gradient(circle at 14% 12%, rgba(59, 130, 246, 0.2), transparent 40%),
+    radial-gradient(circle at 86% 16%, rgba(16, 185, 129, 0.14), transparent 38%),
+    radial-gradient(circle at 52% 88%, rgba(139, 92, 246, 0.14), transparent 44%);
+  --surface: rgba(17, 26, 45, 0.68);
+  --surface-solid: #111a2d;
+  --surface-secondary: rgba(25, 36, 58, 0.72);
+  --glass-border: rgba(148, 163, 184, 0.2);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
   --text-primary: #e7edf8;
   --text-secondary: #94a3b8;
   --border: #253149;

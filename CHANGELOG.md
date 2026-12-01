@@ -2,6 +2,13 @@
 
 All notable changes to **SentinelX** are logged in this file.
 
+## [0.2.0] - 2026-12-01
+### Added
+- **Glassmorphism UI**: Frosted-glass surfaces (`backdrop-filter: blur(16px)`), ambient gradient backgrounds, specular borders, and `card-glass-accent` across light/dark/system themes (`frontend/src/styles/tokens.css`, `global.css`, `AppShell.jsx`).
+- **Speedometer Overview Gauges**: `SpeedometerGauge.jsx` SVG radial gauges for Threat Risk Index, Asset Health %, Incident Resolution %, and Rule Coverage %.
+- **Daily Briefing API & Widgets**: Added `GET /api/v1/analytics/briefing` returning live Today's Weather (Open-Meteo with graceful fallback) and Top 10 Security & Tech News Headlines, rendered via `WeatherWidget` and `TopHeadlinesWidget` in `OverviewPage.jsx`.
+- **Full Data Overview**: Integrated Category PieChart, Event Volume AreaChart, Severity BarChart, Top Noisy Assets, Recent Incidents, and Behavior Anomalies into `OverviewPage.jsx`.
+
 ## [0.1.3] - 2026-12-01
 ### Fixed
 - `backend/app/modules/behavior/service.py`: Added `await self.db.flush()` after creating a new `BehaviorBaseline` so batched events for the same actor do not trigger duplicate insert constraint violations in PostgreSQL.

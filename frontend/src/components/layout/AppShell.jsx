@@ -80,7 +80,9 @@ export function AppShell() {
         style={{
           width: sidebarOpen ? 232 : 68,
           background: "var(--surface)",
-          borderRight: "1px solid var(--border)",
+          backdropFilter: "blur(18px) saturate(160%)",
+          WebkitBackdropFilter: "blur(18px) saturate(160%)",
+          borderRight: "1px solid var(--glass-border, var(--border))",
           display: "flex",
           flexDirection: "column",
           transition: "width 0.18s ease",
@@ -145,7 +147,9 @@ export function AppShell() {
           style={{
             height: 58,
             background: "var(--surface)",
-            borderBottom: "1px solid var(--border)",
+            backdropFilter: "blur(18px) saturate(160%)",
+            WebkitBackdropFilter: "blur(18px) saturate(160%)",
+            borderBottom: "1px solid var(--glass-border, var(--border))",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",

@@ -15,6 +15,8 @@ body,
 body {
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -46,10 +48,23 @@ textarea {
 
 .card {
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
-  padding: 16px 20px;
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--glass-border, var(--border));
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md), var(--glass-highlight, none);
+  padding: 18px 20px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.card-glass-accent {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 100%);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid var(--glass-border, var(--border));
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md), var(--glass-highlight, none);
+  padding: 18px 20px;
 }
 
 .btn {
