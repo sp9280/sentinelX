@@ -2,6 +2,10 @@
 
 All notable changes to **SentinelX** are logged in this file.
 
+## [0.2.1] - 2026-12-01
+### Improved
+- `frontend/src/components/charts/SpeedometerGauge.jsx`: Upgraded speedometer animation with smooth `pathLength` arc sweep, glowing SVG filter, graduated major/minor radial tick marks, spring-driven tapered needle physics, count-up numeric readout (`requestAnimationFrame` with `prefers-reduced-motion` support), and glassmorphic hover elevation.
+
 ## [0.2.0] - 2026-12-01
 ### Added
 - **Glassmorphism UI**: Frosted-glass surfaces (`backdrop-filter: blur(16px)`), ambient gradient backgrounds, specular borders, and `card-glass-accent` across light/dark/system themes (`frontend/src/styles/tokens.css`, `global.css`, `AppShell.jsx`).
