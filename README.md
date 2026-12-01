@@ -61,4 +61,10 @@ cd frontend && npm run test
 
 ## Documentation
 
-See [`docs/`](docs/) for architecture, API conventions, database ERD, threat model, and deployment guides.
+- [Requirements](requirements.md)
+- [Software Requirements Specification (SRS)](docs/product/SRS.md)
+- [Module Requirements Specification (MRS)](docs/product/MRS.md)
+- [How SentinelX Was Created](docs/HOW_IT_WAS_CREATED.md)
+- [Changelog](CHANGELOG.md)
+- [Agent Overview](.agents/overview.md)
+- Full docs directory: [`docs/`](docs/)
